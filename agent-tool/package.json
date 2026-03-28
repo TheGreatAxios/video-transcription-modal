@@ -1,0 +1,19 @@
+{
+  "name": "transcribe-cli",
+  "version": "1.0.0",
+  "description": "CLI tool for Whisper transcription API - agent compatible",
+  "type": "module",
+  "scripts": {
+    "start": "bun run transcribe.ts",
+    "dev": "bun run --watch transcribe.ts",
+    "skills:add": "bun run transcribe.ts skills add",
+    "mcp:add": "bun run transcribe.ts mcp add"
+  },
+  "dependencies": {
+    "incur": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
